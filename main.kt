@@ -1,4 +1,6 @@
 //ae_2026_Josue_Herrera_clase_4
+//clase_4 (commit 6)
+
 data class Student(
     val id: Long,
     val name: String,
@@ -7,7 +9,7 @@ data class Student(
     val isActive: Boolean
 )
 
-fun getStudents(): List<Student> {
+fun getStudents(): MutableList<Student> {
     val jorge = Student(
         name = "Jorge",
         email = "jorge@puce.com",
@@ -29,7 +31,7 @@ fun getStudents(): List<Student> {
         id = 3,
         isActive = true
     )
-    return listOf(jorge, ana, juan)
+    return mutableListOf(jorge, ana, juan)
 }
 
 fun getResult(grade: Int): String {
@@ -37,8 +39,17 @@ fun getResult(grade: Int): String {
 }
 
 fun main() {
+    val estudiantesEstudiosos: MutableList<Student> = mutableListOf()
     for (student in getStudents()) {
-        println("${student.name} está ${getResult(student.grade)}") 
-
+        if (student.grade > 7) {
+            estudiantesEstudiosos.add(student)
+        }
     }
+    println(estudiantesEstudiosos)
+    
+    val estudiantesEstudiosos2: List<Student> = getStudents().filter { loQueSea ->
+        loQueSea.grade > 7
+    }
+    
+   println(estudiantesEstudiosos)
 }

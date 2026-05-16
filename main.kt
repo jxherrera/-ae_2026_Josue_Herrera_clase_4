@@ -1,14 +1,12 @@
 //ae_2026_Josue_Herrera_clase_4
+//ae_2026_Josue_Herrera_clase_4
 fun main() {
-    // simpre debe tipara las variables o constantes
-    val kotlin: String = "jxherrera"
-    var variableMutable: Int = 5
-    println(kotlin)
-    println(variableMutable)
+    val name: String = "Ana"
+    val email: String = "ana@gmail.com"
+    var number: Int = 67
+  // Ana - ana@gmail.com
     
-    variableMutable = 10
-    print(variableMutable)
-    
-    mensaje = "perreo"
-    println(mensaje)
+    println(name + " - " + email)
+    println("$name - $email")
+    println("Te faltaron $(100 - number) para llegar a 100")
 }

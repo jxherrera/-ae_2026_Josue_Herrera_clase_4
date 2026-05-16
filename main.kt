@@ -1,12 +1,19 @@
 //ae_2026_Josue_Herrera_clase_4
 //ae_2026_Josue_Herrera_clase_4
 fun main() {
-    val name: String = "Ana"
-    val email: String = "ana@gmail.com"
-    var number: Int = 67
-  // Ana - ana@gmail.com
+    val grade: Int = 85
     
-    println(name + " - " + email)
-    println("$name - $email")
-    println("Te faltaron $(100 - number) para llegar a 100")
+    if (grade > 70){
+        println("Aprobado")
+    } else {
+        println("Reprobado")
+    }
+    
+    val result: String = if (grade > 70){
+        "Aprobado"
+    } else {
+		"Reprobado"
+    }
+    
+    println(result)
 }

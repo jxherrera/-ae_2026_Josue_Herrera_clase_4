@@ -1,19 +1,20 @@
 //ae_2026_Josue_Herrera_clase_4
-//ae_2026_Josue_Herrera_clase_4
+data class Student (
+    val id: Long,
+    val name: String,
+    val email: String,
+    val grade: Int,
+    val isActive: Boolean
+)
+
 fun main() {
-    val grade: Int = 85
+	val jorge = Student(
+		name = "Jorge",
+   		email = "jorge@puce.com",
+    	grade = 8,
+        id = 1,
+    	isActive = true
+    )
     
-    if (grade > 70){
-        println("Aprobado")
-    } else {
-        println("Reprobado")
-    }
-    
-    val result: String = if (grade > 70){
-        "Aprobado"
-    } else {
-		"Reprobado"
-    }
-    
-    println(result)
+    println(jorge)
 }
